@@ -6,11 +6,13 @@ node_modules/
 .env.*
 !.env.example
 sar.txt
+
 # Build files
 .next/
 dist/
 build/
 coverage/
+start.bat
 
 # Logs
 *.log
